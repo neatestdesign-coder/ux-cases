@@ -1,10 +1,70 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-29",
   "run": {
-    "scanned": 56,
-    "candidates": 5
+    "scanned": 47,
+    "candidates": 6
   },
   "cases": [
+    {
+      "title": "Pandora 3,500 萬人廣告量實驗：廣告多 38%，21 個月後聆聽時數少 2.85%",
+      "original_title": "Measuring Consumer Sensitivity to Audio Advertising: A Field Experiment on Pandora Internet Radio",
+      "url": "https://davidreiley.com/papers/PandoraListenerDemandCurve.pdf",
+      "source": "Pandora 廣告量實驗論文",
+      "tier": 0,
+      "date": "2018-04-21",
+      "author": "Jason Huang、David H. Reiley（Pandora Media／UC Berkeley）、Nickolai M. Riabov",
+      "cats": [
+        "國際品牌"
+      ],
+      "industry": "媒體",
+      "f_industry": [
+        "媒體"
+      ],
+      "f_product": [
+        "行動App"
+      ],
+      "f_goal": [
+        "忠誠"
+      ],
+      "why": "免費版 Pandora 靠音訊廣告賺錢，每多插一則廣告就多一份收入，但也讓聆聽體驗變差。公司需要知道廣告密度和聽眾使用量之間的「需求曲線」，才能判斷廣告該放多少，而一般短期 A/B 測試很難看清這種慢慢累積的體驗傷害。",
+      "how": "2014 年 6 月到 2016 年 4 月，Pandora 把 19% 的聽眾隨機分進 10 組（9 個各占 1% 的實驗組，加上 10% 的對照組），樣本近 3,500 萬人，給每組不同的廣告密度與頻率上限，連續追蹤 21 個月。對照組每小時約 3.63 則廣告，低廣告組約 2.74 則，高廣告組約 5.02 則。研究團隊按月比較各組的每週聆聽時數，並把時數變化拆成「不再活躍」「活躍天數變少」「每天聽得少」三個來源。",
+      "result": "實驗結束時，高廣告組每週聆聽時數比對照組少 2.85%，低廣告組多 1.76%。效果是逐月累積的：作者指出，若只跑一兩個月，會把長期效果低估約 3 倍。減少的時數中，40% 來自聽眾不再活躍，42% 來自活躍天數變少，18% 來自每天聽得少，代表廣告的代價大半落在留存而非單次收聽。不足之處：論文受與 Pandora 的研究協議限制，沒有公開廣告收入，也沒有做完整的成本效益分析，無法回答「多放廣告到底划不划算」。",
+      "caveat": "作者之一任職 Pandora，使用公司內部資料，屬當事團隊第一手研究，但未經第三方獨立重現。論文明言依研究協議「不討論對公司的政策意涵」，也未揭露收入資料，因此只有使用量面向的數字。NN/g 曾轉述此研究（Jakob Nielsen，2018），文中「一個月效果的 7 倍」「41%／59%」與論文原文的「約 3 倍」「40%／42%／18%」口徑不同，本卡一律以論文原文為準。情境是被動收聽的音訊廣告、資料為 2014 到 2016 年，套用到互動性高的網站或 App 時效果量級可能不同。",
+      "takeaway": "會慢慢傷害體驗的變更（加廣告、加推播、加付費牆）不能只看短期實驗：使用者會隨時間「學會」討厭它，觀察窗口太短會系統性低估代價。實務上可以保留長期對照組（holdout），並把留存或活躍率設成守門指標，同時把損失拆成「流失」與「用得少」兩部分，看清代價落在哪一層。",
+      "blurb": "多塞廣告的代價一開始幾乎看不見，聽眾是在一年多裡慢慢聽少，研究團隊把聽眾隨機分到 10 種廣告密度長期追蹤，才發現只跑一兩個月的 A/B 測試會把長期損失低估約 3 倍，而少掉的時數有 4 成來自聽眾不再回來，衡量傷體驗的變更，觀察窗口本身就是設計決定。",
+      "metrics": [
+        [
+          "-2.85%",
+          "高廣告組每週聆聽時數"
+        ],
+        [
+          "+1.76%",
+          "低廣告組每週聆聽時數"
+        ],
+        [
+          "約 3 倍",
+          "短期實驗低估幅度"
+        ],
+        [
+          "40%",
+          "減少時數來自流失"
+        ]
+      ],
+      "scores": [
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "score_notes": [
+        "business_context=2：明確交代廣告收入與聆聽體驗的取捨，以及量化需求曲線的商業需要。",
+        "decision_process=1：實驗設計與分析嚴謹，發現短期測試會低估效果，但沒有被推翻的方案，也未揭露公司後續決策。",
+        "quantified_outcome=2：有對照組基準、各組廣告密度與 21 個月後的聆聽時數差異。",
+        "firsthand=2：作者含 Pandora 研究人員，使用公司內部隨機實驗資料。",
+        "transferability=2：提煉出「傷體驗變更需長期觀察」與「拆解流失與用量」兩條可套用的原則。"
+      ]
+    },
     {
       "title": "Basecamp 改版拿掉首頁註冊表單又沒做 A/B 測試，一年多後補測，放回表單註冊 +16%",
       "original_title": "How we lost (and found) millions by not A/B testing",
@@ -19211,6 +19271,62 @@
     }
   ],
   "rejected": [
+    {
+      "title": "NN/g 轉述 Pandora 廣告量實驗",
+      "url": "https://www.nngroup.com/articles/annoying-ads-cost-business/",
+      "source": "NN/g・Jakob Nielsen",
+      "tier": 2,
+      "scores": [
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "reason": "同題擇優：已改收原始出處論文（firsthand 較高），且本文部分數字口徑（7 倍、41%/59%）與論文原文不一致。"
+    },
+    {
+      "title": "How we reduced churn in a telecom company by 20% in less than 6 months",
+      "url": "https://s3-eu-west-1.amazonaws.com/landingi-editor-uploads/ckbMOiif/SaaS_Manager_case_study.pdf",
+      "source": "AI 代理商案例 PDF・匿名電信",
+      "tier": 0,
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "reason": "gate: floor: firsthand=0 < 1; min_total: 4 < 6（匿名客戶、廠商行銷 PDF，無法溯源，且非 UX 案例）"
+    },
+    {
+      "title": "Vocable Case Study: AI Content Marketing SaaS UX",
+      "url": "https://reloadux.com/case-study/vocable/",
+      "source": "reloadux 案例・Vocable",
+      "tier": 0,
+      "scores": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "reason": "gate: floor: decision_process=0 < 1; floor: transferability=0 < 1; min_total: 3 < 6（代理商作品宣傳，數字無 baseline）"
+    },
+    {
+      "title": "Is Too Much Choice Killing Your Conversion Rates? [Case Studies]",
+      "url": "https://unbounce.com/conversion-rate-optimization/psychology-of-choice-conversion-rates/",
+      "source": "Unbounce 部落格・選擇數量彙整",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "reason": "gate: floor: decision_process=0 < 1; min_total: 4.5 < 6（多案例彙整文，非單一案例）"
+    },
     {
       "title": "FirstCry 用漏斗修 OTP 錯誤與低階機效能，上層漏斗互動提升 3–5%",
       "url": "https://mixpanel.com/customers/how-firstcry-uses-mixpanel-to-optimize-user-engagement-and-drive-business-growth",
