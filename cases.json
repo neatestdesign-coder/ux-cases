@@ -1,10 +1,123 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "run": {
-    "scanned": 42,
-    "candidates": 2
+    "scanned": 46,
+    "candidates": 5
   },
   "cases": [
+    {
+      "title": "印度保健品牌 What's Up Wellness 先查清不是 UX 的錯，改主打護肝訊息：商品頁轉換率 +21.56%",
+      "original_title": "What's Up Wellness Rebuilt Its Product Page Messaging and Increased Conversion Rate With Wingify",
+      "url": "https://wingify.com/success-stories/whats-up-wellness/",
+      "source": "Wingify（VWO）案例・What's Up Wellness",
+      "tier": 2,
+      "date": "2026-11",
+      "author": "Wingify（VWO 母公司）客戶案例團隊，引述 What's Up Wellness 成長經理 Sanmaya Biswal",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "醫療健康",
+      "f_industry": [
+        "醫療健康"
+      ],
+      "f_product": [
+        "電商"
+      ],
+      "f_goal": [
+        "到達頁"
+      ],
+      "why": "這家印度 D2C 保健品牌新推出一款「肺部與肝臟排毒」補充品，商品頁轉換率卻一直打不到品牌其他新品的內部基準。團隊知道有落差、但不知道問題在哪，目標是在不傷害客單價（AOV）的前提下拉高這一頁的轉換率；品牌長期以轉換率與 AOV 壓低獲客成本（CAC）為主要目標。",
+      "how": "團隊沒有直接改按鈕或版面，而是從三個方向先做研究：一是品類市場趨勢與競品訊息；二是自家行為數據，包括商品頁熱圖與 session 錄影、三個月內回購至少兩次的核心顧客、以及廣告端哪些訊息有效；三是客服常見提問。研究先排除了一個常見假設：行為數據顯示頁面沒有可用性問題，UX 本身不是病因。真正的線索是「肝臟健康」相關搜尋正逐漸超過肺部與空汙，訪客也花大量時間在確認產品能不能護肝，客服也一再被問同一題。團隊據此立下假設：把核心訊息改成以護肝為主、針對各購買階段提供說明與佐證，轉換率至少提升 5 到 7%。實驗以「Unique Purchase」為主要指標、加入購物車率為次要指標、AOV 為守門指標（guardrail metric），並新增圖表等易於滑動閱讀的訊息格式。",
+      "result": "以護肝為主軸的實驗組，商品頁轉換率 +21.56%，是團隊原先預估 5 到 7% 的 3 倍以上。不足之處：原文只公布這一個相對提升，沒有基準轉換率、樣本數、測試期間與統計顯著性；被設為守門指標的 AOV 與次要指標加入購物車率的結果也都沒有交代。",
+      "caveat": "轉述鏈：本卡引用實驗平台 Wingify（VWO 母公司）官網的客戶案例，屬廠商自述，內容引述品牌成長經理，無法從品牌端或第三方來源交叉核對。數字可信度疑慮：單一來源、可能偏正面選樣、未經第三方驗證。+21.56% 為相對提升、缺基準值與顯著性；守門指標 AOV 的實際變化未揭露，無法確認「沒傷到 AOV」。",
+      "takeaway": "頁面表現差時，先別急著連發小改版測試：用行為數據排除可用性問題、用市場搜尋趨勢與客服提問找出「顧客真正想確認的那件事」再把訊息重組在它周圍。實驗設計上同時列主要指標、次要指標與守門指標，避免用犧牲客單價換轉換率。",
+      "blurb": "新品排毒補充品一直打不到內部基準，團隊先用熱圖、session 錄影查了一輪，發現頁面根本沒有可用性問題，卡住的是訊息：「肝臟健康」的搜尋早已壓過肺部，客服也一再被問同一題，於是整頁改以護肝為主軸，並把客單價設為守門指標（不能被犧牲的底線）一起盯。",
+      "metrics": [
+        [
+          "+21.56%",
+          "商品頁轉換率"
+        ],
+        [
+          "5 到 7%",
+          "團隊原本預估的提升"
+        ]
+      ],
+      "scores": [
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "score_notes": [
+        "business_context=2：新品轉換率低於內部基準，目標明確（拉轉換、不傷 AOV、壓 CAC）。",
+        "decision_process=2：先研究再假設，明確排除「UX 有問題」的預設，並以量化預估立假設。",
+        "quantified_outcome=1：只有相對提升 +21.56%，無基準值、樣本數，守門指標結果未揭露。",
+        "firsthand=1：實驗平台廠商自述（CRO 平台封頂 1），引述品牌具名人員。",
+        "transferability=2：「先排除可用性、再找顧客真正疑問」與主要／次要／守門三層指標，可直接套用。"
+      ]
+    },
+    {
+      "title": "狗狗 DNA 檢測品牌 Embark 連跑兩輪文案實驗：轉換率 +7%、每工作階段營收 +10%",
+      "original_title": "Embark Veterinary Optimizes Product Pages to Drive Growth",
+      "url": "https://www.abtasty.com/resources/embark-veterinary-optimizes-product-pages-to-drive-growth/",
+      "source": "AB Tasty 案例・Embark Veterinary",
+      "tier": 2,
+      "date": "",
+      "author": "AB Tasty（現併入 Wingify）客戶案例團隊",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "其他",
+      "f_industry": [
+        "其他"
+      ],
+      "f_product": [
+        "電商"
+      ],
+      "f_goal": [
+        "到達頁",
+        "升級"
+      ],
+      "why": "Embark 賣兩種狗狗 DNA 檢測套組：基本版與含遺傳健康資訊的進階版。公司不只要多賣套組，更想讓更多人買進階版，因此實驗不能只看轉換率；團隊同時看客單價（AOV），並把同時涵蓋兩者的每工作階段營收（revenue per session）當主要 KPI。",
+      "how": "團隊在商品頁上分兩輪測試進階版的文案。第一輪準備三種風格：偏情感、偏臨床、兩者折衷，想先知道哪種語氣能讓人理解「多知道一點健康資訊」的價值。第一輪找到方向後，團隊用「what's next」的心態接著追問：既然文案有影響，那加入實際情境範例會不會更好？第二輪準備三種嚴重程度不同的健康範例（較嚴重、折衷、較輕微）來比較。",
+      "result": "第一輪：偏臨床文案勝出，轉換率 +4%，但 AOV 反而 -3.5%，每工作階段營收只 +1%，轉換的提升勉強抵掉客單價的下滑。第二輪：加入情境範例效果明顯，其中「較輕微」的範例表現最好，轉換率 +7%、AOV +9 美元、每工作階段營收 +10%。不足之處：原文沒有提供基準轉換率、樣本數、測試期間與統計顯著性，也沒說明勝出版本是否全面上線。",
+      "caveat": "轉述鏈：本卡引用實驗平台 AB Tasty 官網客戶案例（網址現轉址至 Wingify），屬廠商自述，未具名受訪者，原文未標示發布日期，無法從 Embark 端交叉核對。數字可信度疑慮：單一來源、可能偏正面選樣、未經第三方驗證。所有數字皆為相對變化或增量，缺基準值與顯著性；「較輕微範例勝出」的原因原文未解釋，本卡不做推論。",
+      "takeaway": "想同時賣更多、賣更貴時，用每工作階段營收這類同時涵蓋轉換率與客單價的指標當主 KPI，才看得出「轉換變好但客單價變差」的假勝利。文案實驗可以分層推進：先測語氣方向，再在勝出方向上測具體內容（例如情境範例的嚴重程度）。",
+      "blurb": "公司想多賣的是含健康報告的進階版，所以不只看轉換率：第一輪臨床語氣讓轉換 +4%，客單價卻掉 3.5%，每工作階段營收（同時反映轉換與客單價）只多 1%，差點是場假勝利，於是第二輪再加入健康情境範例，最輕微的那個例子反而賣得最好。",
+      "metrics": [
+        [
+          "+10%",
+          "每工作階段營收"
+        ],
+        [
+          "+7%",
+          "轉換率"
+        ],
+        [
+          "+9 美元",
+          "客單價"
+        ],
+        [
+          "-3.5%",
+          "第一輪客單價"
+        ]
+      ],
+      "scores": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "score_notes": [
+        "business_context=2：說清楚要多賣進階版的商業目標，以及為何以每工作階段營收為主 KPI。",
+        "decision_process=2：兩輪假設→驗證→修正，第一輪呈現轉換升、客單價降的取捨，情感文案被推翻。",
+        "quantified_outcome=1：只有相對變化與 AOV 增量，無基準值、樣本數與顯著性。",
+        "firsthand=1：實驗平台廠商自述（CRO 平台封頂 1），未具名受訪者。",
+        "transferability=1：「用 RPS 防假勝利、分層測文案」有啟發，但未提煉成完整框架。"
+      ]
+    },
     {
       "title": "旅行箱包品牌把保證條款移到首頁 Banner 下：轉換率 +5.82%、每位訪客營收 +7.76%",
       "original_title": "Increase Homepage Conversion with Earlier Value Propositions",
@@ -19331,6 +19444,48 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Strauss Water 先在 Figma 做新版再 A/B 測試，方案選擇頁轉換率 +10%",
+      "url": "https://wingify.com/success-stories/fixing-funnel-drop-off-how-strauss-water-lifted-conversion/",
+      "source": "Wingify（VWO）案例・Strauss Water",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "廠商自述，僅一個約 +10% 的相對數字，無基準、無設計細節與被推翻方案；五維皆 1。gate: min_total: 5.5 < 6"
+    },
+    {
+      "title": "Whitepages 重排定價頁方案比較，一週後轉換率 +23%",
+      "url": "https://wingify.com/success-stories/whitepages-boosts-subscriptions-with-ab-tastys-feature-experimentation/",
+      "source": "Wingify（AB Tasty）案例・Whitepages",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "廠商自述，測試僅一週、無基準與顯著性，過程線性、偏工具宣傳；五維皆 1。gate: min_total: 5.5 < 6"
+    },
+    {
+      "title": "Alma Media 登入付費牆三版測試：中等資訊量勝出",
+      "url": "https://wingify.com/success-stories/alma-media-reads-between-the-clicks/",
+      "source": "Wingify（VWO）案例・Alma Media",
+      "tier": 2,
+      "scores": [
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "reason": "有預測被推翻的好故事（預期最精簡版勝出，結果中間版勝），但全文無任何量化成果。gate: floor: quantified_outcome=0 < 1"
+    },
     {
       "title": "电商网站设计系列（3）：商详页改版设计的复盘思考",
       "url": "https://www.woshipm.com/pd/687387.html",
