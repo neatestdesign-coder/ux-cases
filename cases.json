@@ -1,10 +1,178 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "run": {
-    "scanned": 70,
+    "scanned": 48,
     "candidates": 8
   },
   "cases": [
+    {
+      "title": "Pirelli 把簡化公式搬到首頁反而掉轉換，改組跨職能 CRO 小隊後全站轉換率 +14%",
+      "original_title": "Gotta Catch 'Em All: lead generation and CX evolution at Pirelli",
+      "url": "https://contentsquare.com/customers/pirelli/",
+      "source": "Contentsquare 案例・Pirelli",
+      "tier": 2,
+      "date": "約2025",
+      "author": "Andrea Rapuzzi（Pirelli CRO 與分析負責人）",
+      "cats": [
+        "國際品牌",
+        "更多案例"
+      ],
+      "industry": "其他",
+      "f_industry": [
+        "其他"
+      ],
+      "f_product": [
+        "電商"
+      ],
+      "f_goal": [
+        "行銷導流"
+      ],
+      "why": "Pirelli 旗下 6 個網站每年約 2,500 萬訪客，但輪胎是「怎麼選都不簡單」的複雜商品，網站任務是把它轉成簡單好用的線上選購與名單蒐集體驗。過去數位行銷常針對眼前問題各自快速拍板，部門之間資料不互通、判斷容易被誤導。",
+      "how": "在代理商 BitBang 協助下從小規模起步建立內部 CRO 團隊，用 Contentsquare 觀察真實行為。車款規格頁明明照最佳實務重新設計，測試卻發現使用者偏愛一個原本為 SEO 做的手風琴元件，反而忽略醒目的 CTA，團隊於是順著使用者調整頁面動線。初期「精簡漏斗」奏效後，團隊把同一套簡化策略套到首頁與列表頁，結果數字轉負，才意識到要重想整條旅程。測試量衝高後又出現工程回報程式問題、設計被要求做設計系統以外的元件，最後把 QA、SEO、付費媒體拉進核心小組，定義流程與交付物，改成跨職能協作。",
+      "result": "全站轉換率 +14%，9 個月上線 12 個實驗，勝率「高於預期」；車款規格頁調整後配置次數「顯著提升」。不足：+14% 沒有基準值、時間區間與統計方法，車款頁成果與勝率都只有形容詞，簡化策略在首頁與列表頁的負面幅度也沒揭露。",
+      "caveat": "轉述鏈：刊於行為分析廠商 Contentsquare 官網的客戶故事，內容整理自 Pirelli CRO 負責人 Andrea Rapuzzi 在 Contentsquare 自辦活動 CX Circle 米蘭場的分享，合作代理商 BitBang 亦為 Contentsquare 夥伴，屬廠商自述：單一來源、可能偏正面選樣、未經第三方驗證。+14%、12 個實驗／9 個月已在原文核對，但 +14% 為全站轉換率且未說明基準與比較期間，無法歸因到單一改動。",
+      "takeaway": "最佳實務不等於使用者實際會用的路徑，要讓行為數據決定頁面主角；在一處有效的簡化不能直接複製到別頁，因為各頁在旅程中的任務不同；實驗量放大後，瓶頸會從點子轉到協作，及早把 QA、SEO、媒體納入同一套流程。",
+      "blurb": "照最佳實務改好的規格頁，使用者卻跳過醒目 CTA，跑去用一個原本只為 SEO 做的手風琴元件，團隊乾脆順著行為改動線，偏偏把同一招「精簡」搬到首頁和列表頁時數字轉負，才承認簡化不是萬靈丹：每頁在旅程裡的任務不同，後來測試量一大，連工程與設計系統都開始卡關，CRO 只好從單打改成 QA、SEO、媒體同桌的多人模式。",
+      "metrics": [
+        [
+          "+14%",
+          "全站轉換率"
+        ],
+        [
+          "12 個",
+          "9 個月上線實驗"
+        ],
+        [
+          "2,500 萬",
+          "6 站年訪客"
+        ]
+      ],
+      "scores": [
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "score_notes": [
+        "business_context=2：年 2,500 萬訪客、商品複雜難選、部門各自決策的痛點交代清楚。",
+        "decision_process=2：有「SEO 元件勝過 CTA」與「簡化策略搬到首頁轉負」兩個被推翻的假設。",
+        "quantified_outcome=1：+14% 無基準值與比較期間，其餘成果多為形容詞。",
+        "firsthand=1：當事負責人具名分享，但刊於廠商官網，依規則廠商自述封頂 1。",
+        "transferability=2：三條教訓（安全失敗、簡化非萬靈丹、跨職能協作）可直接套用。"
+      ]
+    },
+    {
+      "title": "DashThis 6 成試用者卡在第一步接資料，按鈕放大上移加搜尋，引導完成率 +50%",
+      "original_title": "Hotjar by Contentsquare enabled DashThis to increase customer satisfaction by +140%",
+      "url": "https://contentsquare.com/customers/dashthis/",
+      "source": "Hotjar 案例・DashThis",
+      "tier": 2,
+      "date": "",
+      "author": "Hotjar／Contentsquare 客戶故事團隊（受訪：DashThis UX 開發負責人 Astrid）",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "",
+      "f_industry": [],
+      "f_product": [
+        "SaaS"
+      ],
+      "f_goal": [
+        "新手引導"
+      ],
+      "why": "DashThis 是行銷報表 SaaS，試用者必須先「新增整合」與「新增資料來源」否則儀表板空白、產品等於不能用。這兩步明顯比後續步驟難完成，約 60% 使用者在第一步就遇到困難，很多人根本沒完成；而團隊過去主要靠直覺與零星訪談決定改什麼，UX 負責人一個人訪談不完全球數千名用戶。",
+      "how": "用 Hotjar 的行為紀錄與回饋分析找出卡點：使用者不知道該點哪裡新增整合，按鈕顏色不夠醒目，在小螢幕解析度下甚至被擠到頁面底部看不到；30 多個整合的清單排列方式也不符合使用者的理解。團隊重排清單版面、加入搜尋列，搭配彈出提示、影片等逐步引導，把按鈕改大改粗，並在頁面上方加放一組按鈕照顧小螢幕使用者，同時簡化其他既有功能。之後 Astrid 每週五固定看行為資料，客戶經理收到抱怨時也先查是否為普遍問題再決定是否修。",
+      "result": "約 10 個月內引導流程完成率 +50%，第一步完成率 +25%；試用期結束時發送的 NPS 問卷顯示客戶滿意度 +140%。不足：+50%、+25%、+140% 都沒有基準值與絕對數字，NPS 的 +140% 計算方式不明（NPS 可為負值，相對百分比意義有限），且多項改動同時上線、未做 A/B 測試，無法拆出各自貢獻。",
+      "caveat": "轉述鏈：原刊於 Hotjar 官網的客戶故事，Hotjar 併入 Contentsquare 後移轉至 Contentsquare 官網，由廠商撰寫、引述 DashThis UX 負責人經驗，屬廠商自述：單一來源、可能偏正面選樣、未經第三方驗證。60%、+50%、+25%、+140% 已在原文核對；+140% 滿意度僅標註來自 NPS 問卷，計算基準不明，宜保守看待。原文未標發佈日期。",
+      "takeaway": "SaaS 啟用的第一道門常是「接上自己的資料」這一步卡住，後面的價值都看不到；先找出使用者在哪一步、因為什麼看不到入口（顏色、小螢幕摺疊、清單分類），再用搜尋與逐步引導降低選擇負擔，比加新功能更能救啟用。",
+      "blurb": "報表工具沒接上資料就是一張空白儀表板，偏偏試用者在「新增整合」這一步大量卡住，行為紀錄一看，原來按鈕顏色太淡，在小螢幕上甚至被擠到頁面最底下，30 多個整合又排得毫無邏輯，團隊於是加搜尋列、把按鈕放大並在上方多放一組，第一步完成率 +25%，啟用的門檻常常只是使用者找不到入口。",
+      "metrics": [
+        [
+          "60%",
+          "第一步遇到困難"
+        ],
+        [
+          "+25%",
+          "第一步完成率"
+        ],
+        [
+          "+140%",
+          "NPS 滿意度"
+        ]
+      ],
+      "scores": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score_notes": [
+        "business_context=2：60% 卡在接資料、沒資料產品就不能用，痛點與商業影響明確。",
+        "decision_process=1：診斷到改動過程具體，但一路順利、無被推翻方案或 A/B 驗證。",
+        "quantified_outcome=1：+50%、+25%、+140% 皆無基準值，NPS 相對值計算不明。",
+        "firsthand=1：廠商撰寫並引述當事人，依規則廠商自述封頂 1。",
+        "transferability=1：「啟用卡在接資料」的觀察有啟發，但未提煉成方法。"
+      ]
+    },
+    {
+      "title": "OLLY 熱圖發現次要活動更受歡迎，首頁主視覺對調後腸道保健頁流量 +404%",
+      "original_title": "How OLLY increased website revenue by +20% using Contentsquare",
+      "url": "https://contentsquare.com/customers/olly/",
+      "source": "Contentsquare 案例・OLLY",
+      "tier": 2,
+      "date": "約2025",
+      "author": "Contentsquare 客戶故事團隊（受訪：OLLY DTC 總監 Jennifer Peters、網站體驗經理 Mac Smith）",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "醫療健康",
+      "f_industry": [
+        "醫療健康"
+      ],
+      "f_product": [
+        "電商"
+      ],
+      "f_goal": [
+        "到達頁",
+        "升級"
+      ],
+      "why": "美國維他命軟糖品牌 OLLY 的 DTC 電商團隊，每年有固定節奏的活動與新品上市，需要讓到達頁與商品頁（PDP）貼近顧客實際期待，而不是照團隊自己的偏好排版；「訂閱省錢」是 PDP 上的關鍵行動。",
+      "how": "用 Contentsquare 的區塊熱圖、旅程分析與「吸引力分數」（attractiveness rate，衡量區塊被點擊的分布與比率）逐頁拆解。PDP 上「Subscribe & Save」曝光率 51%，點擊率卻只有 1.15%，配送選項點擊率 0.91%，使用者在訂閱配送選項上平均猶豫 1.82 秒，團隊判斷是價值說明不清，於是改寫文案強調訂閱折扣，並加一個資訊圖示開啟彈窗補充說明，不把頁面塞滿。轉換率 2.39% 的健身到達頁出口率偏高，熱圖顯示營收最高的 Workout 軟糖與 Tin Deal 曝光不到 40%，就把它們與 CTA 往上移。首頁原本女性保健佔主視覺、腸道保健放次要位置，吸引力分數卻顯示腸道保健互動很強，團隊直接把兩者對調。",
+      "result": "首頁對調後，腸道保健到達頁流量 +404%（相較前 2 週），相關 PDP Big 10 Probiotic 工作階段 +167%，Supergood Superfoods 單品營收 +138%；整體網站營收 +20%（月增）、平均客單價 +3%。不足：+404% 是前後 2 週比較，主視覺換位本來就會導流，流量增幅不等於整體轉換提升；+20% 營收為月增且未排除季節與活動影響；PDP 訂閱改版後的訂閱率變化完全沒揭露。",
+      "caveat": "轉述鏈：刊於行為分析廠商 Contentsquare 官網的客戶故事，由廠商撰寫並引述 OLLY DTC 總監與網站體驗經理，屬廠商自述：單一來源、可能偏正面選樣、未經第三方驗證。51%、1.15%、1.82 秒、2.39%、+404%、+167%、+138%、+20%、+3% 已在原文核對；所有成果皆為前後期比較而非 A/B 測試，+20% 營收月增可能混入活動檔期效應。",
+      "takeaway": "曝光高但點擊低，代表使用者看到了卻不懂價值，該補的是說明而不是更大的按鈕；版位優先序要跟著互動數據走，團隊心中的主打商品不一定是顧客最想點的，換位前後各看 2 週就能快速驗證。",
+      "blurb": "女性保健是品牌主打，自然放在首頁主視覺，次要位置的腸道保健卻在「吸引力分數」上搶走風頭，團隊乾脆對調，單品營收跟著 +138%，同一套眼光也用在商品頁：「訂閱省錢」曝光 51%、點擊只有 1.15%，使用者還猶豫了 1.82 秒，問題出在價值沒說清楚，補一個資訊彈窗就好，別讓團隊偏好凌駕顧客用行為投的票。",
+      "metrics": [
+        [
+          "+138%",
+          "單品營收"
+        ],
+        [
+          "+167%",
+          "相關商品頁工作階段"
+        ],
+        [
+          "+20%",
+          "網站營收月增"
+        ]
+      ],
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "score_notes": [
+        "business_context=1：有 DTC 成長與訂閱的目標，但未交代具體營運痛點或規模壓力。",
+        "decision_process=1：每項改動都有數據診斷，但過程一路順利，沒有失敗或被推翻的方案。",
+        "quantified_outcome=1：多為前後期相對值，+404% 為 2 週比較，訂閱改版成果未揭露。",
+        "firsthand=1：廠商撰寫並具名引述當事人，依規則廠商自述封頂 1。",
+        "transferability=2：「高曝光低點擊＝價值不清」「版位依互動重排」可直接套用。"
+      ]
+    },
     {
       "title": "Appfire 用「註冊→設定→頓悟→習慣」四段啟用框架管 38 個 App，一個 Jira App 抵達註冊 +117%",
       "original_title": "How Appfire developed and Evangelized a common activation Methodology",
@@ -20005,6 +20173,76 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Škoda UK 精簡車款到達頁，庫存查詢頁轉換率年增 +44.5%",
+      "url": "https://contentsquare.com/customers/skoda/",
+      "source": "Contentsquare 案例・Škoda UK",
+      "tier": 2,
+      "scores": [
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "reason": "decision_process=0：只列工具與「精簡到必要資訊」的目標，沒寫實際改了什麼；+44.5% 為年增比較，無法歸因。（gate：floor: decision_process=0 < 1; min_total: 5.5 < 6）"
+    },
+    {
+      "title": "Sonepar 平台採用率 +300%",
+      "url": "https://contentsquare.com/customers/sonepar/",
+      "source": "Contentsquare 案例・Sonepar",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "reason": "decision_process=0：僅泛述用行為數據優化 A/B 測試與全通路旅程，無具體決策與基準值。（gate：floor: decision_process=0 < 1; min_total: 4.5 < 6）"
+    },
+    {
+      "title": "Hussle 用流失問卷與憤怒點擊頻道抓 bug",
+      "url": "https://contentsquare.com/customers/hussle/",
+      "source": "Hotjar 案例・Hussle",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reason": "quantified_outcome=0：除調查 1,000+ 流失用戶外無任何成果數據，偏工具使用心得。（gate：floor: quantified_outcome=0 < 1; min_total: 4.5 < 6）"
+    },
+    {
+      "title": "HeyOrca 用 Hotjar 兩天找到 bug，NPS 54",
+      "url": "https://contentsquare.com/customers/heyorca/",
+      "source": "Hotjar 案例・HeyOrca",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "reason": "decision_process=0、transferability=0：NPS 54 無基準，內容為工具導購式見證。（gate：floor: decision_process=0 < 1; floor: transferability=0 < 1; min_total: 3.5 < 6）"
+    },
+    {
+      "title": "HelloSign 用 Heap 發現手機簽署轉換較差",
+      "url": "https://contentsquare.com/customers/hellosign/",
+      "source": "Heap 案例・HelloSign",
+      "tier": 2,
+      "scores": [
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reason": "quantified_outcome=0：摘要初評未見任何前後數據，僅描述改採 Heap 與行動優先簽署頁方向。（gate：floor: quantified_outcome=0 < 1; min_total: 5.5 < 6）"
+    },
     {
       "title": "FLOA 改版終身保固商品頁、計算機移到首屏，一個月轉換 +60%",
       "url": "https://contentsquare.com/customers/floa/",
