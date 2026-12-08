@@ -1,10 +1,65 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "run": {
     "scanned": 61,
-    "candidates": 6
+    "candidates": 5
   },
   "cases": [
+    {
+      "title": "Bonjoro 把試用期改成「寄滿 15 支影片才結束」，月流失率 12.9%→4.8%",
+      "original_title": "How we Reduced Churn by Over 60% by Only Converting Product Qualified Leads",
+      "url": "https://medium.com/@amaannathoo/how-we-reduced-churn-by-over-60-by-only-converting-product-qualified-leads-977ae2485253",
+      "source": "Bonjoro 成長團隊自述",
+      "tier": 0,
+      "date": "2018-05",
+      "author": "Amaan Nathoo（Bonjoro 團隊成員）",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "",
+      "f_industry": [],
+      "f_product": [
+        "SaaS"
+      ],
+      "f_goal": [
+        "升級",
+        "新手引導"
+      ],
+      "why": "Bonjoro 是讓業務用個人化短影片問候客戶的 SaaS，年費約 300 到 600 美元、大多自助付費。2017 年 9 月到 2018 年 2 月流失率上升 61%，團隊把數字丟進 Nickelled 的成長天花板計算器，得出只剩約兩個月就會「新增客戶數＝流失客戶數」，於是全隊轉向處理流失。",
+      "how": "先照 Typeform 客戶成功主管的分群法，以「每週寄出影片數」把客戶分成 5 群並比較留存曲線，發現 80% 的流失來自每週寄不到 5 支的「沒起步」用戶，很多人在還沒得到價值前就先刷卡、1 到 3 個月後取消。第一版對策是把 MQL 改成產品合格名單（PQL），以「寄出 15 支影片」為門檻再推業務 demo，但用戶照樣自己刷卡，業務介入沒用。第二版直接改試用規則：試用在「滿 2 週」或「寄滿 15 支」之間取較晚者才結束，未達門檻前即使輸入信用卡也不扣款。",
+      "result": "改制後流失率由 12.9 降到 4.8（降幅 63%，原文未註明單位，依脈絡應為月流失率%）；同期 ARPU 增加 2 美元、每月新增客戶數不減反增，團隊原本擔心擋掉付費會拖慢成長並未發生。用同一計算器重算，成長天花板由約 2 個月延到約 6 年。不足：沒有對照組，流失下降與 ARPU、新客成長同時發生，無法完全歸因於試用規則；觀察期只有「幾個月」。",
+      "caveat": "團隊成員親撰（Medium 個人部落格，2018 年），屬第一手但為自述、單一來源、未經第三方驗證。流失率數字未標單位與計算口徑；前後對照非 A/B 實驗，同期還有 ARPU 與獲客變化；「6 年天花板」來自第三方試算器的線性推估，不是實際結果；文章距今已久，現行方案可能不同。",
+      "takeaway": "用「使用量分群＋留存曲線」找出最會流失的那一群，再把付費門檻綁在使用者真正拿到價值的里程碑（PQL），而不是綁在時間；低客單、自助轉換的產品，與其加業務接觸，不如直接改產品規則；也提醒一點：先用天花板模型算出「降流失」與「多拉新」哪個槓桿更大，再決定全隊重心。",
+      "blurb": "分群一看才發現，80% 的流失來自每週寄不到 5 支影片的人，他們多半還沒嘗到甜頭就先刷了卡，團隊先試著在寄滿門檻時推業務 demo，用戶卻照樣自己付款，於是乾脆改規則：沒達到產品合格名單（PQL，用實際使用量判斷誰準備好付費）的門檻前不扣款，寧可晚收錢，也只收拿到價值的人的錢。",
+      "metrics": [
+        [
+          "12.9→4.8",
+          "月流失率"
+        ],
+        [
+          "80%",
+          "流失來自低使用群"
+        ],
+        [
+          "2 個月→6 年",
+          "成長天花板試算"
+        ]
+      ],
+      "scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "score_notes": [
+        "business_context=2：流失上升 61%、成長天花板只剩約兩個月，商業壓力具體。",
+        "decision_process=2：先試 PQL 推業務失敗，再改成產品內試用規則，有被推翻的方案。",
+        "quantified_outcome=2：流失率 12.9→4.8 有前後對照，但單位未標、無對照組。",
+        "firsthand=2：Bonjoro 團隊成員親撰，具名。",
+        "transferability=2：使用量分群→找價值里程碑→綁付費門檻，是可直接套用的 PQL 框架。"
+      ]
+    },
     {
       "title": "信用合作社開戶申請第一屏加上「5 分鐘」與備件清單，完成率 13.08%→15.91%",
       "original_title": "Credit Union Application Checklist: +21.61% Completion Lift",
@@ -20343,6 +20398,34 @@
     }
   ],
   "rejected": [
+    {
+      "title": "FACEIT 精簡新手儀表板，首場對戰玩家 +12%",
+      "url": "https://mixpanel.com/customers/faceit-builds-better-player-experience-customer-success-story",
+      "source": "Mixpanel 案例・FACEIT",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "min_total: 5.5 < 6；廠商自述、+12% 無 baseline，作法僅一句「減少儀表板雜訊」，缺乏過程與可遷移框架。"
+    },
+    {
+      "title": "OneLaunch 把安裝時的揭露視窗拆散到引導流程，轉換 +60%",
+      "url": "https://mixpanel.com/customers/onelaunch-accelerates-innovation-with-mixpanel",
+      "source": "Mixpanel 案例・OneLaunch",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "min_total: 5.5 < 6；廠商自述、+60% 無 baseline 與測試細節，多數篇幅為工具推薦。"
+    },
     {
       "title": "codeSpark 用 Mixpanel 讓首月留存達 85%",
       "url": "https://mixpanel.com/customers/codespark-user-retention/",
