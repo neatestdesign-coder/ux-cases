@@ -1,10 +1,65 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "run": {
-    "scanned": 75,
-    "candidates": 12
+    "scanned": 52,
+    "candidates": 3
   },
   "cases": [
+    {
+      "title": "高單價安防電商把評價、客服與免運常駐畫面，轉換率 0.06%→0.14%，營收卻只多 36.7%",
+      "original_title": "Security Trust Signals Drive 36.7% More Revenue: A Simple CRO Win",
+      "url": "https://www.conversionteam.com/case-studies/security-trust-signals-drive-36-7-more-revenue-a-simple-cro-win/",
+      "source": "ConversionTeam 案例・安防設備電商",
+      "tier": 0,
+      "date": "2025-02",
+      "author": "ConversionTeam",
+      "cats": [
+        "顧問／商業視角",
+        "更多案例"
+      ],
+      "industry": "",
+      "f_industry": [],
+      "f_product": [
+        "電商"
+      ],
+      "f_goal": [
+        "其他"
+      ],
+      "why": "這家高單價安防設備電商其實已有 Google 評價、線上客服與免運，但這些信任元素被放在首屏以下、各頁位置不一，消費者在決定是否下單的關鍵時刻看不到；網站轉換率只有 0.06%，在電商中屬極低水準。",
+      "how": "參考過往同類測試的發現，只在桌機、全站做 A/B 測試：把 Google 評價徽章改成跟著捲動的浮動元素、調整線上客服的位置提高可及性、讓免運訊息在每一頁都看得到。三個信任元素一次同時改動。",
+      "result": "兩組各約 2.4 萬名使用者（對照 24,646、變體 24,434），轉換率從 0.06% 升到 0.14%（+133.3%，p≈0.0018，代理商自估保守提升 103%），測試期間營收 +36.7%。轉換率翻倍多、營收卻只多三成多，代表變體的平均客單價明顯下降，原文沒有解釋這個落差。代理商也自承測試期數字要打折看，但為了不延誤上線，沒有延長測試取得更精準的長期估計。",
+      "caveat": "此為 CRO 代理商 ConversionTeam 自行發佈的客戶案例，客戶以「高單價安防設備電商」匿名，屬單一來源、可能偏正面選樣、數字未經第三方驗證。關鍵數字（0.06%→0.14%、+36.7% 營收、各組人數、p 值）取自原文結果表與統計附錄，內部可對上，但無法向當事品牌求證。以人數換算，對照組約 15 筆、變體約 34 筆訂單，絕對樣本極小，提升幅度的信賴區間必然很寬；轉換率與營收增幅的落差推算客單價約降四成（本站推算，原文未說明）。三個元素同時改，無法拆出各自貢獻；僅限桌機。",
+      "takeaway": "高單價、高風險的購買，信任訊號要出現在「決定的那一刻」而不是頁尾：把既有的評價、客服、免運做成常駐元素，往往比新增內容更省力。但低基期轉換率下的大幅提升要回頭換算成實際訂單數，並同時看營收與客單價，避免把小樣本的波動當成勝利。",
+      "blurb": "評價、客服、免運這些信任元素網站本來就有，偏偏都躲在首屏以下、各頁位置不一，買高價安防設備的人在下單前一刻根本看不到，團隊於是把 Google 評價做成跟著捲動的浮動徽章，但換算回來兩組只有約 15 筆對 34 筆訂單，營收增幅也遠小於轉換率，提醒低基期的翻倍數字要先回頭數訂單。",
+      "metrics": [
+        [
+          "0.06%→0.14%",
+          "桌機轉換率"
+        ],
+        [
+          "+36.7%",
+          "測試期營收"
+        ],
+        [
+          "約 15→34 筆",
+          "換算訂單數"
+        ]
+      ],
+      "scores": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "score_notes": [
+        "商業脈絡 1：點出高單價品類重信任、信任元素被埋沒與 0.06% 低轉換，但未連到具體營收規模或業務壓力。",
+        "決策過程 1：有「依過往測試發現→假設→A/B」的流程，但三元素同時改、無被推翻方案，過程線性。",
+        "量化成果 2：轉換率前後對照、各組人數、p 值與營收提升俱全；惟訂單絕對數極小。",
+        "第一手 1：代理商自述、客戶匿名，封頂 1。",
+        "可遷移 2：提煉「信任訊號要常駐在決策時刻」與「測試期提升要打折、用保守估計」兩個可複用原則。"
+      ]
+    },
     {
       "title": "SEO 外包商 TheHOTH 把首頁砍到只剩註冊表單，註冊率從 1.39% 升到 13.13%，但名單品質成了新代價",
       "original_title": "TheHOTH Tests A Sign-Up Form Using Wingify To Increase Sign-ups",
@@ -21820,6 +21875,34 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Popsa 用分群 A/B 測試改寫裝置端照片模型，功能可見度 +17%",
+      "url": "https://mixpanel.com/customers/how-popsa-experiments-with-confidence-across-millions-of-users",
+      "source": "Mixpanel 案例・Popsa",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "gate：min_total: 5.5 < 6。+17%「功能可見度」未定義指標、無 baseline 與樣本數，AOV／轉換「沒下降」也無數字；內容多在介紹 Mixpanel 分群與事件治理功能，決策過程線性，可遷移原則（分群驗證各區段、負面結果也有價值）未展開。"
+    },
+    {
+      "title": "Migros One 導入 Mixpanel 與 Omtera，活動從構想到上線由 4 天縮到 2 小時",
+      "url": "https://mixpanel.com/customers/how-migros-one-accelerated-growth-campaigns-with-mixpanel-omtera",
+      "source": "Mixpanel 案例・Migros One",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "gate：min_total: 5.5 < 6。核心是分析工具與行銷流程效率，非 UX 改動；「活動成效 +32%」「互動 +148%」皆未定義指標與 baseline，屬廠商工具推廣性質。"
+    },
     {
       "title": "英國酒店 The Vineyard 把訂房 CTA 移到首屏，進訂房頁點擊率 +32%",
       "url": "https://wingify.com/success-stories/the-vineyard/",
