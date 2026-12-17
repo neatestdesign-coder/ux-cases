@@ -1,10 +1,66 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "run": {
-    "scanned": 52,
-    "candidates": 3
+    "scanned": 47,
+    "candidates": 2
   },
   "cases": [
+    {
+      "title": "AssessmentDay 拿掉落地頁的 FAQ 區塊，銷售轉換 +62%，但連截圖一起刪反而下滑約 3%",
+      "original_title": "AssessmentDay Tested Landing Page Content For Increased Conversions",
+      "url": "https://wingify.com/success-stories/assessmentday/",
+      "source": "VWO 案例・AssessmentDay",
+      "tier": 2,
+      "date": "2011-09",
+      "author": "VWO (Wingify) 案例團隊",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "教育",
+      "f_industry": [
+        "教育"
+      ],
+      "f_product": [
+        "其他"
+      ],
+      "f_goal": [
+        "到達頁"
+      ],
+      "why": "AssessmentDay 販售求職用的線上性向測驗練習題，與求職網站 WikiJob 合作經營一個聯名落地頁，流量全部來自 WikiJob 的自然流量導流（橫幅與文字連結）；團隊想知道這頁的說服內容是在幫忙還是在擋路，目標是提高購買轉換。",
+      "how": "在合作夥伴 WikiJob（同為 VWO 用戶）建議下做 split URL 測試，原頁含「截圖」與「FAQ」兩個區塊，設計三個變體：只拿掉 FAQ、只拿掉截圖、兩者都拿掉，逐一拆解每個區塊的貢獻。",
+      "result": "只拿掉 FAQ 的版本銷售 +62%，只拿掉截圖 +56%；但兩個區塊都刪掉後轉換反而比原版低約 3%。團隊結論是「少即是多，但有極限」：單一區塊是阻力，全部拿掉又失去購買前需要的資訊。",
+      "caveat": "VWO (Wingify) 自行發布的客戶成功故事，廠商自述案例，第一手性封頂：單一來源、可能偏正面選樣、數字未經第三方驗證。原文只給相對提升百分比，沒有 baseline 轉換率、樣本數、測試期間與統計顯著性；三個變體是否同時跑、各自流量多少也未揭露，在小流量下 +62% 與 +56% 和「兩者都刪 -3%」的落差可能含不少雜訊。案例年代約 2011 年，流量只來自單一聯盟夥伴，外推需謹慎。",
+      "takeaway": "想精簡頁面時，把區塊拆開逐一移除、再加一組「全部移除」，才看得出哪個區塊是阻力、哪些資訊其實是購買的必要條件；別假設刪得越多越好，元素之間會互相影響。",
+      "blurb": "流量全靠合作求職網站導入，訪客到頁前多半已被說服，團隊懷疑頁面內容在擋路，於是把截圖、FAQ 拆開各刪一次，再加一組兩者都刪：單刪截圖也 +56%，偏偏兩個一起拿掉轉換不升反降，說明精簡頁面有底線，該拆開測每個區塊，而非一口氣全砍。",
+      "metrics": [
+        [
+          "+62%",
+          "只刪 FAQ 的銷售"
+        ],
+        [
+          "+56%",
+          "只刪截圖的銷售"
+        ],
+        [
+          "約 -3%",
+          "兩區塊都刪"
+        ]
+      ],
+      "scores": [
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "score_notes": [
+        "商業脈絡 1：交代了聯盟導流的流量結構與提高銷售的目標，但沒有轉換率或營收規模。",
+        "決策過程 2：三個變體拆解單一與組合移除，其中「全刪」版本失敗，有被推翻的假設。",
+        "量化成果 1：只有相對提升百分比，無 baseline、樣本數與顯著性。",
+        "第一手 1：VWO 廠商自述，封頂 1。",
+        "可遷移 1：有「少即是多但有極限」的啟發，但未提煉成可操作的方法。"
+      ]
+    },
     {
       "title": "高單價安防電商把評價、客服與免運常駐畫面，轉換率 0.06%→0.14%，營收卻只多 36.7%",
       "original_title": "Security Trust Signals Drive 36.7% More Revenue: A Simple CRO Win",
@@ -21875,6 +21931,20 @@
     }
   ],
   "rejected": [
+    {
+      "title": "CRO 代理商替 SEO 公司重做預約頁，時段點擊 +119%",
+      "url": "https://wingify.com/success-stories/convert-better/",
+      "source": "VWO 案例・Convert Better",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "gate：min_total: 5.5 < 6。只有「時段點擊 +119%」與「多 7 筆表單」，無 baseline、樣本數與顯著性；改版一次動了標題、文案、日曆位置與社會證明，無法歸因；另一個 CTA 換色測試 +77.71% 屬單薄微調，全文偏 VWO 免費方案宣傳。"
+    },
     {
       "title": "Popsa 用分群 A/B 測試改寫裝置端照片模型，功能可見度 +17%",
       "url": "https://mixpanel.com/customers/how-popsa-experiments-with-confidence-across-millions-of-users",
