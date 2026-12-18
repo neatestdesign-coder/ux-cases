@@ -1,10 +1,122 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "run": {
-    "scanned": 47,
-    "candidates": 2
+    "scanned": 51,
+    "candidates": 6
   },
   "cases": [
+    {
+      "title": "rebuy 在 App 首頁放一個「你的手機值多少」入口，估價 Samsung 手機的用戶 +30%，但「多問幾題能減少驗貨爭議」的假設被數據推翻",
+      "original_title": "How creating a customer-centric culture led to increased conversions",
+      "url": "https://amplitude.com/blog/rebuy-analytics-experiment-conversions",
+      "source": "Amplitude 案例・rebuy",
+      "tier": 2,
+      "date": "2023-10",
+      "author": "Hernán García（rebuy 產品負責人）",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "",
+      "f_industry": [],
+      "f_product": [
+        "電商",
+        "行動App"
+      ],
+      "f_goal": [
+        "其他"
+      ],
+      "why": "rebuy 是德國柏林的二手電子產品與媒體回收轉售電商（約 500 名員工、15 人產品團隊），生意的上游是向用戶收購舊機，收得到貨才有庫存可賣。App 用戶常想先知道自己手機值多少，但要點好幾層畫面才拿得到估價，賣機流程的入口被埋起來；同時，用戶自評成色與倉庫專家驗貨結果不一致（內部稱為 conflict）也是營運痛點。",
+      "how": "產品團隊從 Google Analytics 換到 Amplitude Analytics 與 Experiment，先用漏斗與 Journeys 找出掉點，再用深度訪談驗證是全體還是特定族群的問題。兩個實驗：一是在 App 首頁加一個磚塊，直接問「想知道你的裝置值多少嗎？」並直連估價問卷；二是 A/B 測試賣機問卷的題數，假設題目問得越細，驗貨爭議越少。",
+      "result": "首頁估價入口讓估價 Samsung 手機的用戶數 +30%、估價手機的用戶數 +11%，帶來更多可轉售庫存，也吸引到原本沒打算賣機的用戶。失敗的一面：不論問卷題數多寡，用戶自評與專家驗貨的爭議數都不變，團隊因此改去重想「問什麼」而非「問幾題」。另一個反例是：訪談中用戶對某些促銷活動很興奮，但數據顯示多數用戶並不買單、對營收影響可忽略。",
+      "caveat": "轉述鏈：文章由 rebuy 產品負責人 Hernán García 具名撰寫，但刊登在工具廠商 Amplitude 官方部落格，屬廠商平台上的客戶自述，第一手性封頂 1：單一來源、可能偏正面選樣、數字未經第三方驗證。+30% 與 +11% 皆為相對提升，沒有 baseline、樣本數、測試期間與統計顯著性；「Samsung phones 30%、phones 11%」原文口徑未說明清楚，推斷為 Samsung 機型子集與全部手機兩組，請以原文為準。文中其餘「提升轉換率與加購」未給數字。",
+      "takeaway": "把用戶最想問的問題（我的東西值多少）直接做成首頁入口，是低成本打開供給端漏斗的作法；而當直覺假設（多問幾題就少爭議）被實驗推翻時，該換的是問題的種類，不是數量。量化數據找掉點、質化訪談找原因，兩者互相校正，訪談中的熱情不等於全體行為。",
+      "blurb": "回收舊機要靠用戶先估價，偏偏估價入口藏在好幾層畫面後面，團隊直接在首頁問一句「你的裝置值多少」，連原本沒想賣的人都點進來；另一場實驗就沒這麼順，原以為問卷問得越細、自評與驗貨的落差越小，結果題數怎麼調爭議都不變，該改的是問什麼，而訪談裡用戶很興奮的促銷，數據上也幾乎沒人買單。",
+      "metrics": [
+        [
+          "+30%",
+          "估價 Samsung 手機用戶"
+        ],
+        [
+          "+11%",
+          "估價手機用戶"
+        ],
+        [
+          "0 變化",
+          "題數對驗貨爭議"
+        ]
+      ],
+      "scores": [
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "score_notes": [
+        "商業脈絡 2：清楚交代回收轉售模式需要庫存、估價入口過深與驗貨爭議兩個營運痛點。",
+        "決策過程 2：「多問幾題減少爭議」的假設被 A/B 測試推翻後轉向，並有訪談與數據互相矛盾的反例。",
+        "量化成果 1：只有相對提升百分比，無 baseline、樣本數與顯著性，口徑略含糊。",
+        "第一手 1：當事人具名撰寫，但刊於 Amplitude 廠商平台，封頂 1。",
+        "可遷移 2：提煉出「量化找掉點、質化找原因並互相校正」的可複用方法。"
+      ]
+    },
+    {
+      "title": "TourRadar 把被長標題擠到摺疊下方的訂購鈕拉回首屏，訂購轉換 +2.7%，補齊住宿資訊後客服詢問 -25%",
+      "original_title": "TourRadar increases booking conversion rates by 2.7% with Amplitude",
+      "url": "https://amplitude.com/blog/tourradar-increases-conversion-rates",
+      "source": "Amplitude 案例・TourRadar",
+      "tier": 2,
+      "date": "2024-12",
+      "author": "Clemens Grave（TourRadar 前產品總監）",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "旅遊",
+      "f_industry": [
+        "旅遊"
+      ],
+      "f_product": [
+        "雙邊平台",
+        "電商"
+      ],
+      "f_goal": [
+        "結帳"
+      ],
+      "why": "TourRadar 是多日跟團行程的訂購平台（5 萬多個行程、2,500 家業者、160 多國）。公司擴張後，各團隊用不同公式算轉換率（有的含互動 session、有的不含），同一指標各說各話，加上 BigQuery＋Looker 報表載入慢，洞察來得太晚；同時約 35% 的訂購前客服詢問都在問住宿細節，拖慢訂購。",
+      "how": "先從 Google Analytics 轉到 Amplitude，統一指標與維度定義、讓各部門自助查數據，並以 Session Replay 取代 Hotjar。分析團隊發現商品頁標題過長時，會把行動呼籲（CTA）按鈕擠到摺疊下方，於是假設把 CTA 拉回首屏能提升互動，重做首屏區塊讓 CTA 在各種螢幕尺寸都可見並做實驗。另外花約 3 個月與 2,500 多家業者合作，補上住宿照片與說明。",
+      "result": "CTA 首屏化讓更多人進入行程的可訂日期區塊與結帳頁，訂購轉換率 +2.7%。補齊住宿資訊後，客服詢問量 -25%，客服得以處理更複雜、更高價值的問題。文章也坦言轉向「把旅程看成觸點網絡而非漏斗」是在行銷預算縮減下維持效率的作法。",
+      "caveat": "轉述鏈：文章由 TourRadar 前產品總監 Clemens Grave 具名撰寫，刊登在工具廠商 Amplitude 官方部落格，屬廠商平台上的客戶自述，第一手性封頂 1：單一來源、可能偏正面選樣、數字未經第三方驗證。+2.7% 為相對提升，無 baseline 轉換率、樣本數、測試期間與顯著性；-25% 客服詢問是 3 個月專案的前後比較而非對照實驗，可能混入季節與其他變因。文章大部分篇幅在推介工具，設計決策細節有限。",
+      "takeaway": "做實驗之前，先把「轉換率」怎麼算統一成單一事實來源，否則各團隊的勝負無從比較。檢查商品頁時，要用最長的真實內容（例如超長標題）去測版面，確認關鍵 CTA 在各螢幕尺寸都留在首屏；客服詢問的主題分布，則是找出頁面資訊缺口的免費線索。",
+      "blurb": "公司越長越大，各團隊竟用不同公式算轉換率，同一個數字各說各話，團隊先把指標定義收斂成單一事實來源才開始做實驗，第一刀就切在一個不起眼的版面 bug：行程標題一長，訂購鈕就被擠到摺疊下方，而客服紀錄裡三成多的訂購前詢問都在問住哪裡，等於用戶在告訴你頁面缺了什麼。",
+      "metrics": [
+        [
+          "+2.7%",
+          "訂購轉換率"
+        ],
+        [
+          "-25%",
+          "客服詢問量"
+        ],
+        [
+          "35%",
+          "訂購前詢問問住宿"
+        ]
+      ],
+      "scores": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "score_notes": [
+        "商業脈絡 2：指標定義混亂、洞察延遲、35% 詢問集中在住宿資訊，痛點具體。",
+        "決策過程 1：有「CTA 被擠下摺疊」的假設與驗證，但過程線性，沒有被推翻的方案。",
+        "量化成果 1：+2.7% 無 baseline 轉換率；-25% 為前後比較非對照實驗。",
+        "第一手 1：當事人具名撰寫，但刊於 Amplitude 廠商平台，封頂 1。",
+        "可遷移 1：有統一指標與 CTA 首屏的啟發，但未提煉成完整方法。"
+      ]
+    },
     {
       "title": "AssessmentDay 拿掉落地頁的 FAQ 區塊，銷售轉換 +62%，但連截圖一起刪反而下滑約 3%",
       "original_title": "AssessmentDay Tested Landing Page Content For Increased Conversions",
@@ -21931,6 +22043,62 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Le Figaro 縮短訂閱流程，訂閱數 +14.3%",
+      "url": "https://pages.kameleoon.com/en/figaro-ab-testing-conversion-funnel",
+      "source": "Kameleoon 案例・Le Figaro",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "reason": "floor: decision_process=0 < 1；floor: transferability=0 < 1；min_total: 3.5 < 6（廠商一頁式摘要，未說明縮短了哪些步驟與測試過程，完整內容需留資下載）"
+    },
+    {
+      "title": "IKKS 調整導覽選單分頁順序，點擊 +16.5%",
+      "url": "https://pages.kameleoon.com/en/ab-testing-ikks-menu",
+      "source": "Kameleoon 案例・IKKS",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "reason": "floor: decision_process=0 < 1；floor: transferability=0 < 1；min_total: 3.5 < 6（僅有結果數字，無變體與過程說明）"
+    },
+    {
+      "title": "Lacoste 測試尺碼推薦工具，銷售 +1.47%、退貨 -22.8%",
+      "url": "https://pages.kameleoon.com/en/ab-testing-lacoste-size-widget",
+      "source": "Kameleoon 案例・Lacoste",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "min_total: 5.5 < 6（痛點清楚但無 baseline、樣本與測試設計細節，過程線性）"
+    },
+    {
+      "title": "Club Med 首頁依「山／海」偏好個人化，每位訪客 session +18%",
+      "url": "https://pages.kameleoon.com/en/success-story-club-med-perso-homepage",
+      "source": "Kameleoon 案例・Club Med",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "reason": "floor: decision_process=0 < 1；floor: transferability=0 < 1；min_total: 3.5 < 6（僅一段引言與單一數字）"
+    },
     {
       "title": "CRO 代理商替 SEO 公司重做預約頁，時段點擊 +119%",
       "url": "https://wingify.com/success-stories/convert-better/",
