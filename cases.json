@@ -1,10 +1,67 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "run": {
-    "scanned": 50,
-    "candidates": 3
+    "scanned": 43,
+    "candidates": 8
   },
   "cases": [
+    {
+      "title": "健身品牌 22 個月跑 252 場 A/B 測試：三分之一勝出，實測增收 17.3 萬美元、年化上看 1,600 萬",
+      "original_title": "Profitable Media Ran 252 Tests for a Massive Fitness Brand and Found Up to 8 Figures of Additional Revenue With Convert",
+      "url": "https://www.convert.com/case-studies/convert-case-study-profitable-media/",
+      "source": "Convert 案例・Profitable Media",
+      "tier": 2,
+      "date": "2026-12",
+      "author": "Convert 撰寫，執行方為 CRO／martech 代理商 Profitable Media，客戶創辦人匿名引述",
+      "cats": [
+        "更多案例",
+        "顧問／商業視角"
+      ],
+      "industry": "醫療健康",
+      "f_industry": [
+        "醫療健康"
+      ],
+      "f_product": [
+        "電商"
+      ],
+      "f_goal": [
+        "結帳"
+      ],
+      "why": "一家年營收八位數美元的健身課程品牌，靠影片銷售信（VSL）、測驗與結帳漏斗賣課程，兩條主漏斗一年有數百萬訪客，從廣告、VSL、測驗、結果頁、結帳、加購到訂閱試用，每一步都會漏掉一些買家：在這個量級，轉換率動 1% 就是真金白銀，弄壞一步也一樣。團隊需要在每個環節快速測試，又不能拖慢頁面或弄壞結帳，還得算清楚包含加購與訂閱在內的真實營收。",
+      "how": "先把自建購物車、CRM、聯盟追蹤與 email 平台串起來，讓每筆訂單都能回溯來源，並把分流改成伺服器端，每個變體在伺服器上做成獨立頁面，避免頁面載入後閃動。北極星指標定為每訪客營收（RPV，含前端、加購與訂閱訂單）。每週排測試日程，每個點子附假設、對照頁與設計稿，用 ICE（影響、信心、難易）評分排序。當兩條漏斗表現落差時，逐頁比對、下真實測試訂單、補追蹤，先分清是 bug 還是值得測的行銷問題。關鍵取捨：流量夠大，變體明顯領先就提早收測，不一定等到 95% 顯著，因為等待的成本高於誤判的風險，再用 QA 受眾、小流量起跑、上線後複查來控管。勝出的點子直接排進下一條漏斗重測。",
+      "result": "2025 年 1 月到 2026 年 10 月共 252 場測試、約 1,020 萬訪客，86 場勝出並上線（約三分之一）；測試期間實測多賺 172,646 美元、多 4,930 筆訂單，若所有提升都維持，年化上限約 1,600 萬美元。代表性勝出：結帳頁改寫成像銷售頁，RPV +5.6%、銷售 +5.7%；第二條漏斗的結帳點子 RPV +18.7%，移植到主漏斗再贏 +15.7%；測驗題改成彈窗 RPV +28.1%，改版後重測仍 +11.1%；加進度條 RPV +20.2%；播放器從 Vimeo 換成 Wistia RPV +11.7%。失敗面同樣具體：新漏斗對美國流量兩度輸掉（-15%、-25%），訂單頁的訂閱定價彈窗讓營收 -45%，一鍵結帳加離站確認 -18%，加購多塞第二件商品 -21%，這些都沒上線。",
+      "caveat": "轉述鏈：本文為 A/B 測試工具廠商 Convert 官網發布的客戶案例，執行方 Profitable Media 具名，但客戶品牌匿名（只稱八位數營收健身品牌），屬廠商／代理商自述，第一手性封頂 1：單一來源、可能偏正面選樣、未經第三方驗證，無法向當事品牌求證。關鍵數字（252／86、10.2M 訪客、172,646 美元、4,930 筆、各測試 RPV）取自原文結果表，年度拆分加總可對上。1,600 萬美元是模型推估上限：假設提升不衰退、且把可能在同頁重疊的勝出直接相加，原文自承提升通常會隨時間衰退；實測下限 17.3 萬美元與上限差距近百倍，應以下限為準。提早收測、不等 95% 顯著會提高偽陽性比例，原文未揭露各測試樣本數、信賴區間與上線後複查的結果。",
+      "takeaway": "大流量漏斗可以用「提早收測＋小流量起跑＋上線後複查」換取測試速度，但要把實測下限與模型上限分開報告，別讓年化推估取代真實增收。最值得測的常是結帳、試用這類「無聊頁面」；在一條漏斗勝出的點子要移植到下一條重測，而輸掉的測試也要算進成果：沒上線的 -45% 就是保住的營收。",
+      "blurb": "流量大到多等一天都是錢，團隊於是做了取捨：變體明顯領先就提早收測，不死等 95% 顯著，再用小流量起跑、上線後複查把風險圍住，結果最賺的是結帳頁、試用頁這類「無聊頁面」輸的那些也沒白跑：一個訂閱定價彈窗讓營收少了 45%，幸好沒上線。",
+      "metrics": [
+        [
+          "86/252",
+          "勝出並上線的測試"
+        ],
+        [
+          "$172,646",
+          "測試期間實測增收"
+        ],
+        [
+          "+28.1%",
+          "測驗改彈窗 RPV"
+        ]
+      ],
+      "scores": [
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "score_notes": [
+        "商業脈絡 2：多步漏斗、年數百萬訪客、1% 即真金白銀，並以含加購與訂閱的 RPV 為北極星。",
+        "決策過程 2：ICE 排序、漏斗落差先分 bug 或行銷問題、提早收測的取捨與風控，並列出多個失敗測試。",
+        "量化成果 2：有實測絕對增收、訂單數、測試與勝出數，以及各測試 RPV 提升；年化上限另有說明。",
+        "第一手 1：執行代理商具名但刊於工具廠商平台、客戶匿名，CRO 群組封頂 1。",
+        "可遷移 2：實測下限與模型上限分開報告、勝出點子跨漏斗重測、把失敗測試算進成果，皆可直接套用。"
+      ]
+    },
     {
       "title": "Northwestern Mutual 讓產品經理自己看數據：被質疑的功能採用率從 3% 拉到近 100%，零結果搜尋 -40%",
       "original_title": "Northwestern Mutual becomes data-driven with Heap by Contentsquare",
@@ -22101,6 +22158,90 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Clarins 用日月圖示區分日霜晚霜、離站浮層推新品",
+      "url": "https://contentsquare.com/customers/clarins/",
+      "source": "Contentsquare 案例・Clarins",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reason": "floor: quantified_outcome=0 < 1; min_total: 4.5 < 6（三項優化皆只寫「提升轉換」無任何成果數字，僅有「約 70% 顧客未購買」的症狀描述）"
+    },
+    {
+      "title": "Pets Place 寵物用品個人化推薦，每用戶營收 +15%",
+      "url": "https://www.dynamicyield.com/case-studies/pets-place/",
+      "source": "Dynamic Yield 案例・Pets Place",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "min_total: 5.5 < 6（廠商自述，+15%／+18%／+8% 皆無 baseline，且 8% 標題寫每用戶營收、內文寫每用戶購買次數，口徑疑誤植；推薦策略比較的結果未揭露，過程線性）"
+    },
+    {
+      "title": "PointsBet 用行為分析與 Slack 警示，一個多月救回 1,400 位下注受阻客戶",
+      "url": "https://contentsquare.com/customers/pointsbet/",
+      "source": "Contentsquare 案例・PointsBet",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "min_total: 5.5 < 6（量化僅有警示抓到 17 場賽事、1,400 位客戶，UX 改善無前後數據；內容偏工具與 MCP 導購）"
+    },
+    {
+      "title": "fresh 用旅程分析找出新品加購率偏低原因",
+      "url": "https://contentsquare.com/customers/fresh/",
+      "source": "Contentsquare 案例・fresh",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reason": "floor: quantified_outcome=0 < 1; min_total: 4.5 < 6（全文無任何成果數字，僅描述發現與流程）"
+    },
+    {
+      "title": "抽獎行銷活動改版復盤：概率卡與中獎區間設計",
+      "url": "https://www.woshipm.com/share/6138834.html",
+      "source": "人人都是產品經理・抽獎活動改版",
+      "tier": 4,
+      "scores": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "reason": "floor: quantified_outcome=0 < 1（作者聲明數據已脫敏、非真實，且只設計了埋點指標，未報告上線成效）"
+    },
+    {
+      "title": "官網全新改版設計思路復盤",
+      "url": "https://www.woshipm.com/pd/1775524.html",
+      "source": "人人都是產品經理・官網改版",
+      "tier": 4,
+      "scores": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "reason": "floor: quantified_outcome=0 < 1; min_total: 5 < 6（純設計流程分享，無任何成效數據，第二次改版文章發布時尚未上線）"
+    },
     {
       "title": "Paired 情侶 App 跑 13 個實驗，免費試用轉付費 +5%、關鍵參與指標 +40%",
       "url": "https://amplitude.com/blog/paired-amplitude-engagement-retention",
