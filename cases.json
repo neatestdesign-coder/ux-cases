@@ -1,10 +1,67 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "run": {
-    "scanned": 43,
-    "candidates": 8
+    "scanned": 33,
+    "candidates": 7
   },
   "cases": [
+    {
+      "title": "幼教 App 的電商板塊復盤：首月 GMV 近 100 萬，秒殺迭代後再成長 50%",
+      "original_title": "复盘：在线教育业务的电商板块的运营与发展",
+      "url": "https://www.woshipm.com/operate/5040881.html",
+      "source": "人人都是產品經理・白說運營",
+      "tier": 4,
+      "date": "2021-08",
+      "author": "白說運營（筆名），當事公司電商板塊運營負責人，公司未具名",
+      "cats": [
+        "更多案例"
+      ],
+      "industry": "教育",
+      "f_industry": [
+        "教育"
+      ],
+      "f_product": [
+        "電商",
+        "行動App"
+      ],
+      "f_goal": [
+        "習慣養成"
+      ],
+      "why": "一家在線幼教公司的正價課學員 App 使用頻次與時長都高，公司要提升付費用戶的 LTV（客戶終生價值），於是在 App 內開電商板塊，只吃站內流量、不對外投放。家長群調研發現寶媽主要在公眾號被推文帶貨，影響購買的第一因素是內容（對孩子成長有沒有幫助），其次才是價格，所以板塊從一開始就定調為內容帶貨，品類選玩具：不受尺碼顏色限制、退換貨成本低、不需額外經營許可、又能和幼教理念結合。",
+      "how": "選品交給用戶：1.0 版上線類似小紅書的 UGC 測評社區，匯出高讚高評內容組成清單交採購談合作，再由內部評審團試用、編輯寫成 PGC，形成 PGC 為主、UGC 為輔的推薦模式。入口從與主業務並列的 Tab 改為首頁金剛區（主功能圖示區）5 個 icon 之一。節奏固定在週一、三、五上新，每次 4 到 5 款、只賣 2 天，月選品控制在 50 個內以配合人力。GMV 停滯 3 個月後試秒殺：先不開發工具，只用文案與視覺強調限量低價驗證，有效才開發含預熱、催付、限購的秒殺模組。接著做 1 元秒殺拉流量，卻引來 2 萬多人搶 3 個名額、服務當機，也讓大多數人敗興而歸，於是改成秒殺結束後自動推「專屬優惠」3 款商品，再延伸成有開獎門檻的 1 元抽獎、未中獎發券。活動名稱反覆綁時間（週三秒殺日、一三五上新節），讓用戶養成自己來逛的習慣，省下宣傳資源。",
+      "result": "首月試營運 GMV 近 100 萬元、客單價 80 元、人員轉化率 15%；首頁到電商板塊的導流約 20% 到 30%。第一款秒殺品以 29.9 元賣出近 3,000 件，帶動當期上新 GMV +50%；中期迭代後 GMV 平均成長 50% 進入穩定期。失敗與遺憾同樣具體：板塊流量高度依賴主業務、自身難找增長點；因分銷毛利低，增長部門試算獨立投放大概率虧本而放棄；直播帶貨起步晚、新號權重低，錯過微信視頻號紅利；數據看板不完善、常靠經驗猜測；沒有客服系統，拉低下單意願、推高退貨。",
+      "caveat": "作者以筆名發表、公司未具名，雖為當事運營負責人親撰，但數字無法向第三方或公司求證。GMV「近 100 萬」「平均成長 50%」皆為約數，未說明比較期間與統計口徑，「人員轉化率 15%」的分母未定義；秒殺 +50% 為單期前後比較，未控制季節與選品差異，並非對照實驗。案例為 2019 到 2020 年中國微信生態（公眾號、社群、微信視頻號），通路情境與台灣不同。",
+      "takeaway": "新促銷機制先用文案與視覺「假裝有功能」驗證需求，有效再投開發；高熱度低中獎率的活動要替落空的大多數設計出口（自動推專屬優惠），否則熱度會反噬信任；把活動名稱綁上固定時間，是用最少宣傳資源培養回訪習慣的作法。",
+      "blurb": "第一次辦 1 元秒殺，3 個名額湧進 2 萬多人，伺服器當場當機，多數人還空手而回，團隊於是補上出口：秒殺一結束就自動換成 3 款「專屬優惠」接住落空的人，而秒殺本身也是先只靠文案與視覺試水溫，確定有效才開發成模組，先驗證再投資源，讓有限人力花在刀口上。",
+      "metrics": [
+        [
+          "近 100 萬",
+          "首月試營運 GMV"
+        ],
+        [
+          "近 3,000 件",
+          "29.9 元秒殺品銷量"
+        ],
+        [
+          "+50%",
+          "秒殺帶動當期 GMV"
+        ]
+      ],
+      "scores": [
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "score_notes": [
+        "商業脈絡 2：明確以提升付費用戶 LTV 為目標、只吃站內流量，並交代選品與內容帶貨的商業理由。",
+        "決策過程 2：先以文案驗證秒殺再開發、1 元秒殺當機與失望後補救、因毛利放棄投放，含失敗與修正。",
+        "量化成果 1：有 GMV、客單價、銷量等絕對數，但多為約數、口徑未定義，且非對照實驗。",
+        "第一手 2：作者為該電商板塊運營負責人親撰，惟公司未具名。",
+        "可遷移 2：先假功能驗證再開發、替落空用戶設計出口、活動綁時間養習慣，皆可直接套用。"
+      ]
+    },
     {
       "title": "健身品牌 22 個月跑 252 場 A/B 測試：三分之一勝出，實測增收 17.3 萬美元、年化上看 1,600 萬",
       "original_title": "Profitable Media Ran 252 Tests for a Massive Fitness Brand and Found Up to 8 Figures of Additional Revenue With Convert",
@@ -22158,6 +22215,90 @@
     }
   ],
   "rejected": [
+    {
+      "title": "Viber 用 Mixpanel 漏斗把建群入口移進一對一聊天，訊息量 +15%",
+      "url": "https://mixpanel.com/customers/viber-increased-messaging-one-billion-users/",
+      "source": "Mixpanel 案例・Rakuten Viber",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "有具名 PM 與三個改版（鍵盤按鈕排序 A/B、建群入口、Android Direct Share），但 +15%／+10%／+9% 皆無 baseline、樣本與期間，無失敗迭代，屬廠商自述；gate：min_total: 5.5 < 6"
+    },
+    {
+      "title": "Ovoko 以 Mixpanel 消除分析瓶頸，洞察速度快 10 到 15 倍",
+      "url": "https://mixpanel.com/customers/ovoko-analytics-faster-insights-using-mixpanel",
+      "source": "Mixpanel 案例・Ovoko",
+      "tier": 2,
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "主軸為分析工具導入與數據文化，量化指標是洞察速度與採用率，非產品體驗×商業成果；gate：min_total: 5.5 < 6"
+    },
+    {
+      "title": "尚酷網球：把冷門運動做熱的品牌復盤",
+      "url": "https://www.woshipm.com/marketing/3837711.html",
+      "source": "人人都是產品經理・尚酷網球",
+      "tier": 4,
+      "scores": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "reason": "品牌定位與行銷復盤，未見可驗證的成果數據；gate：floor: quantified_outcome=0 < 1、min_total: 5 < 6"
+    },
+    {
+      "title": "Built for Mars：Audible 回購體驗拆解",
+      "url": "https://builtformars.com/case-studies/audible",
+      "source": "Built for Mars・Audible",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "reason": "第三方體驗拆解、全文付費牆，無當事方決策過程與成果數據；gate：floor: decision_process=0 < 1、floor: quantified_outcome=0 < 1、min_total: 3.5 < 6、caveat: 二手案（firsthand<2）必須附回溯 caveat"
+    },
+    {
+      "title": "Built for Mars：Zara 十億美元錯失的機會",
+      "url": "https://builtformars.com/case-studies/zara",
+      "source": "Built for Mars・Zara",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "reason": "第三方體驗拆解、全文付費牆，營收潛力為推估，無實際成果數據；gate：floor: decision_process=0 < 1、floor: quantified_outcome=0 < 1、min_total: 3.5 < 6、caveat: 二手案（firsthand<2）必須附回溯 caveat"
+    },
+    {
+      "title": "Built for Mars：英國 12 家銀行 UX 900 天進展",
+      "url": "https://builtformars.com/case-studies/ux-banking-chapter-7",
+      "source": "Built for Mars・UX of Banking",
+      "tier": 2,
+      "scores": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "reason": "多家銀行體驗評測彙整、付費牆，非單一案例，無商業成果數據；gate：floor: decision_process=0 < 1、floor: quantified_outcome=0 < 1、min_total: 3.5 < 6、caveat: 二手案（firsthand<2）必須附回溯 caveat"
+    },
     {
       "title": "Clarins 用日月圖示區分日霜晚霜、離站浮層推新品",
       "url": "https://contentsquare.com/customers/clarins/",
